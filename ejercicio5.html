@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Ejercicio 5</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="ejercicio1.html">Ejercicio 1♡</a></li>
+                <li><a href="ejercicio2.html">Ejercicio 2☘</a></li>
+                <li><a href="ejercicio3.html">Ejercicio 3✿</a></li>
+                <li><a href="ejercicio4.html">Ejercicio 4ッ</a></li>
+                <li><a href="ejercicio5.html">Ejercicio 5♤</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="clicks">
+        <div class="containerC">
+            <h3>Contador de clicks</h3>
+            <p id="clics">0</p>
+            <input type="button" id="boton" value="Haz clic">
+        </div>
+    </main>
+    <script>
+        const clics = document.getElementById('boton');
+        var contador = 0;
+        const texto = document.getElementById('clics');
+
+        clics.addEventListener('click', () => {
+            contador++;
+            texto.innerText = contador;
+        });
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Ejercicio 3</title>
+    <script>
+        function ocultar(){
+            var texto;
+            const foto = document.querySelector('.imagen');
+            if (document.getElementById('boton').value == "Ocultar Imagen") {
+                texto = "Mostrar Imagen";
+                foto.style.display = 'none';
+            
+            } else {
+                texto = "Ocultar Imagen";
+                foto.style.display = 'block';
+            }
+            document.getElementById('boton').value = texto;
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="ejercicio1.html">Ejercicio 1♡</a></li>
+                <li><a href="ejercicio2.html">Ejercicio 2☘</a></li>
+                <li><a href="ejercicio3.html">Ejercicio 3✿</a></li>
+                <li><a href="ejercicio4.html">Ejercicio 4ッ</a></li>
+                <li><a href="ejercicio5.html">Ejercicio 5♤</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="imagenO">
+        <img src="images/solitario.gif" alt="Portada de Solitario" class="imagen">
+        <input id="boton" type="button" value="Ocultar Imagen" onclick="ocultar();">
+    </main>
+</body>
+
+</html>

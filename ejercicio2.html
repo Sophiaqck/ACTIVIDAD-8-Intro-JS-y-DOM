@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Ejercicio 2</title>
+    <script>
+        function cambiarColor(){
+            const notas= document.getElementsByClassName('nota');
+            for(i=0;i<notas.length;i++){
+                notas[i].style.color = '#6d95a9';
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="ejercicio1.html">Ejercicio 1♡</a></li>
+                <li><a href="ejercicio2.html">Ejercicio 2☘</a></li>
+                <li><a href="ejercicio3.html">Ejercicio 3✿</a></li>
+                <li><a href="ejercicio4.html">Ejercicio 4ッ</a></li>
+                <li><a href="ejercicio5.html">Ejercicio 5♤</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="cColor">
+        <h3 id="titulo">¿Por que leer Agatha Christie?</h3>
+        <p class="nota">Leer a Agatha Christie es adentrarse en el arte del misterio en su forma más pura. Conocida como
+            la reina del crimen, su habilidad para construir tramas llenas de giros inesperados y finales ingeniosos ha
+            cautivado a lectores durante generaciones. En cada historia, Christie logra que lo cotidiano se vuelva
+            intrigante: una cena, un tren o una casa de campo pueden convertirse en escenarios de secretos, mentiras y
+            asesinatos que mantienen al lector al borde del asiento hasta la última página.</p>
+
+        <p class="nota">Además, sus personajes son memorables y complejos. Detectives como Hércules Poirot o Miss Marple
+            no solo resuelven crímenes, sino que también ofrecen una mirada aguda sobre la naturaleza humana. Christie
+            no se limita a escribir sobre el “quién lo hizo”, sino que explora el “por qué”: la ambición, los celos, el
+            miedo o el amor que llevan a una persona a cometer un delito. Sus obras, más que historias policiales, son
+            retratos sociales y psicológicos disfrazados de entretenimiento.</p>
+
+        <p class="nota">Por último, leer a Agatha Christie es una experiencia que estimula la mente. Cada novela invita
+            al lector a participar activamente, a observar pistas, analizar comportamientos y construir hipótesis como
+            un verdadero detective. Su estilo claro, preciso y envolvente la hace accesible para todo tipo de público,
+            al mismo tiempo que ofrece una lección magistral de narrativa y estructura. En un mundo donde todo parece
+            predecible, Christie nos recuerda el placer de la sorpresa y el poder de una buena historia.</p>
+
+        <input id="boton" type="button" value="Cambiar Color" onclick="cambiarColor();">
+    </main>
+</body>
+
+</html>

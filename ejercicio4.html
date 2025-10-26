@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Ejercicio 4</title>
+    <script>
+        function cambiarColor(){
+            const parrafo = document.querySelectorAll('.fondos');
+            for(i=0;i<parrafo.length;i++){
+                parrafo[i].style.backgroundColor = 'lightblue';
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="ejercicio1.html">Ejercicio 1♡</a></li>
+                <li><a href="ejercicio2.html">Ejercicio 2☘</a></li>
+                <li><a href="ejercicio3.html">Ejercicio 3✿</a></li>
+                <li><a href="ejercicio4.html">Ejercicio 4ッ</a></li>
+                <li><a href="ejercicio5.html">Ejercicio 5♤</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="sections">
+        <section class="fondos">
+            <h3>Gatitos</h3>
+            <p>Hay algo casi terapéutico en observar a un gato dormir. Su serenidad, la forma en que se acurruca bajo un
+                rayo de sol o el leve movimiento de su cola, transmite una paz que pocas cosas logran. Los gatos nos
+                enseñan a disfrutar el silencio y los momentos simples, a no correr cuando no es necesario, y a
+                encontrar placer en la quietud. Son pequeños maestros de la paciencia y del descanso.</p>
+        </section>
+        <section class="fondos">
+            <h3>Café</h3>
+            <p>Más que una bebida, el café es un momento. Es ese pequeño respiro que separa lo cotidiano de lo
+                significativo, el instante en que los pensamientos se acomodan y la creatividad despierta. Cada sorbo es
+                una pausa que reconecta contigo mismo, un recordatorio de que incluso en los días más caóticos, puedes
+                crear tu propio espacio de calma.</p>
+            <img src="images/portada22.jpg" alt="gato acostado">
+        </section>
+        <section class="fondos">
+            <h3>Humbe Humbe</h3>
+            <p>La música de Humbe tiene algo íntimo y honesto: una mezcla entre nostalgia, amor y autodescubrimiento.
+                Sus letras parecen hablarte directamente, como si entendiera lo que no sabes poner en palabras.
+                Escucharlo es dejarte llevar por una atmósfera suave pero intensa, donde cada nota se convierte en una
+                emoción, y cada canción, en un refugio emocional que te recuerda que sentir también es sanar.</p>
+        </section>
+        <input id="boton" type="button" value="Cambiar color" onclick="cambiarColor();">
+    </main>
+</body>
+
+</html>

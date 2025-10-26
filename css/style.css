@@ -1,0 +1,144 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins';
+}
+
+header {
+    background-color: #c5cc82;
+    padding: 10px;
+    margin-bottom: 50px;
+}
+
+body {
+    background-image: url('../images/fondo.jpg');
+}
+
+.inicio h5 {
+    color: #97a13b;
+    font-weight: 600;
+}
+
+.inicio .card {
+    background-color: #f2f6f7;
+}
+
+nav {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 4px;
+}
+
+nav ul li {
+    display: inline;
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #6d95a9;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    color: #db88a4;
+}
+
+#boton {
+    background-color: #e0a3bb;
+    border-radius: 30px;
+    color: #b83556;
+    text-decoration: none;
+    margin-top: 20px;
+    padding: 4px 20px 4px 20px;
+    font-weight: 600;
+    border-color: #b83556;
+}
+
+.cTitulo {
+    background-color: white;
+    padding: 30px;
+    margin: 10px;
+    text-align: center;
+}
+
+#titulo {
+    color: #db88a4;
+    margin-bottom: 10px
+}
+
+.cColor {
+    background-color: white;
+    padding: 30px;
+    margin: 10px;
+    text-align: center;
+}
+
+.nota {
+    text-align: left;
+    margin-bottom: 20px;
+    margin-top: 25px;
+}
+
+.imagen {
+    height: 350px;
+    width: auto;
+    margin-bottom: 20px;
+}
+
+.imagenO {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.imagenO #boton {
+    margin-left: 20px;
+}
+
+.sections {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.fondos {
+    padding: 10px;
+}
+
+.fondos h3 {
+    color: #565e0f;
+}
+
+.fondos img {
+    width: 100px;
+    height: auto;
+}
+
+.clicks {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    margin: 0;
+}
+
+.containerC {
+    background-color: #6d95a9;
+    padding: 30px;
+    margin: 0;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    color: white;
+}
